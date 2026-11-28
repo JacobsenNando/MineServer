@@ -82,6 +82,8 @@ Acampamento, mina, vila e carta continuam de boa com uma pessoa só.
 
 A **classe** define seu equipamento e seu jeito de lutar. O **ofício** define o que você consegue fabricar e melhorar.
 
+Você pode segurar equipamentos de outra classe para transportar ou temperar peças. Usar armas, conjurar e vestir armaduras exige a classe compatível.
+
 * **Prática.** Minerar, lutar, plantar e outras ações desenvolvem habilidades automaticamente.
 * **Árvore.** Abra com `K` e escolha um ramo de classe. A árvore de classe tem até 13 pontos e a de armas tem até 6.
 * **Primeiro tomo.** Crie um livro de feitiços na mesa de encadernação para definir a classe. Um tomo novo de outra classe permite mudar e devolve os pontos gastos na árvore.
