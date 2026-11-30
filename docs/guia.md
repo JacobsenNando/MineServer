@@ -125,6 +125,16 @@ Com as mãos vazias, interaja com o **caldeirão fervente** para jurar. Fogo, la
 
 Para imbuir um cajado, combine ametista e Solvente no suporte de poções. Ative o cristal no caldeirão fervente e passe para um caldeirão com água fria quando a barra indicar **Estabilize agora** e o cristal brilhar em branco. Com o cajado na mão principal, agache-se e use a mesa de encantamentos para abrir o ritual do catalisador.
 
+### Cozinheiro, Lavrador e Pescador
+
+Escolha o ofício no manual comum. Com o manual especializado na mão, agache-se e use sua estação para jurar. Os novos ofícios têm graus próprios. Seis trabalhos do grau atual promovem o jogador. Chegar a Oficial abre uma vaga para aprender outro ofício do povoado.
+
+- **Cozinheiro.** Jure na panela do Farmer’s Delight e use uma fonte de calor para cozinhar. Agache-se com o ingrediente principal na mão principal e o complemento na outra. Use a panela para iniciar e repita quando aparecer o vapor branco. O manual mostra as combinações de beterraba e cogumelo, batata e ovo, peixe e cogumelo. Ingredientes de especialistas aumentam a saciedade.
+- **Lavrador.** Jure na composteira. Use farinha de osso agachado em beterrabas maduras para colher e replantar. No grau Oficial, dê semente de trigo a uma galinha adulta para obter ovo do curral. No grau Mestre, cultive batata selecionada.
+- **Pescador.** Jure no barril. Pesque em águas abertas, com a vara na mão principal e a isca na outra. Recolha assim que a boia afundar. Semente de trigo, favo de mel e bagas brilhantes liberam capturas diferentes conforme o grau.
+
+Comida comum, colheita comum e pesca comum ficam disponíveis. Qualquer jogador pode comprar e consumir os pratos especiais. Combine trocas e encomendas diretamente com quem trabalha no povoado.
+
 ## Regras de encantamento
 
 Aldeões não vendem livros encantados. Reparo continua disponível como recompensa de exploração, e os itens que já têm Reparo continuam funcionando.
