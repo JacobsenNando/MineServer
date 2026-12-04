@@ -33,7 +33,7 @@ function Test-SameInstallerTree([string]$Src, [string]$Dest) {
   return ($code -eq 0)
 }
 
-function Update-InstallerFromGitHub {
+function Update-InstallerFromGitHub([System.Collections.IDictionary]$InstallerParameters) {
   if ($env:MINESERVER_SKIP_UPDATE -eq "1") { return }
   if (Test-Path -LiteralPath (Join-Path $Root ".git")) { return }
   if (Test-MinecraftClientOpen) {
@@ -106,16 +106,16 @@ function Update-InstallerFromGitHub {
   Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
   Write-Host "Pasta atualizada. Continuo a instalação com a versão nova."
   $bound = @()
-  foreach ($key in $PSBoundParameters.Keys) {
+  foreach ($key in $InstallerParameters.Keys) {
     $bound += "-$key"
-    $bound += [string]$PSBoundParameters[$key]
+    $bound += [string]$InstallerParameters[$key]
   }
   $env:MINESERVER_SKIP_UPDATE = "1"
   & powershell.exe -NoProfile -ExecutionPolicy Bypass -File (Join-Path $Root "instalar.ps1") @bound
   exit $LASTEXITCODE
 }
 
-Update-InstallerFromGitHub
+Update-InstallerFromGitHub -InstallerParameters $PSBoundParameters
 
 $Req = Join-Path $Root "requirements\client.txt"
 if (-not (Test-Path $Req)) {
