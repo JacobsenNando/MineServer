@@ -53,6 +53,7 @@ O instalador baixa esta lista. O servidor não está neste repositório.
 - [Runes](https://modrinth.com/mod/lP9Yrr1E) `runes-fabric-1.3.2+26.2.jar`
 - [Shogi](https://modrinth.com/mod/bi4iCmsw) `shogi-fabric-26.2-26.2.0.8.jar`
 - [Skill Tree (RPG Series)](https://modrinth.com/mod/skill-tree) `skill_tree-fabric-1.6.2+26.2.jar`
+- [Simple Voice Chat](https://modrinth.com/mod/9eGKb6K1) `voicechat-fabric-2.6.22+26.2.jar`
 - [Skill Proficiencies](https://modrinth.com/mod/d4TtjlpN) `specialities-1.6.4+26.2.jar`
 - [skniro's Furniture](https://modrinth.com/mod/pezpt98N) `SkniroFurniture-1.6.0-26.2-Fabric.jar`
 - [Spell Engine](https://modrinth.com/mod/XvoWJaA2) `spell_engine-fabric-1.10.9+26.2.jar`
