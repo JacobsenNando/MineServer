@@ -16,6 +16,7 @@ O instalador baixa esta lista. O servidor não está neste repositório.
 - [Cardinal Components API](https://modrinth.com/mod/K01OU20C) `cardinal-components-api-8.0.1.jar`
 - [Cloth Config v26.2](https://modrinth.com/mod/9s6osm5g) `cloth-config-26.2.155.jar`
 - [Clumps](https://modrinth.com/mod/Wnxd13zP) `Clumps-fabric-26.2-26.2.1.jar`
+- [Combat Roll](https://modrinth.com/mod/combat-roll) `combat_roll-fabric-3.0.1+26.2.jar`
 - [Cristel Lib](https://modrinth.com/mod/cl223EMc) `cristellib-fabric-26.2-3.1.13.jar`
 - [Critical Strike](https://modrinth.com/mod/critical-strike) `critical_strike-fabric-1.0.6+26.2.jar`
 - [Damage Tester](https://modrinth.com/mod/frsShSJ6) `damage_tester-fabric-26.2-1.0.1.jar`
